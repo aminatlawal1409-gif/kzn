@@ -155,10 +155,10 @@ export default function Footer() {
             <div>
               <h4 className="font-montserrat text-xs font-700 tracking-[0.25em] text-white/40 uppercase mb-3">Contact</h4>
               <div className="flex flex-col gap-1.5 font-inter text-sm text-kzn-muted">
-                <p>+27 (0) 00 000 0000</p>
-                <p>info@kzngymcenter.co.za</p>
-                <p>123 Fitness Street, Durban</p>
-                <p>KwaZulu-Natal, South Africa</p>
+                <p>08165407224</p>
+                <p>shamsudeenola6@gmail.com</p>
+                <p>Block 2, Peace Close,</p>
+                <p>Lagos Island</p>
               </div>
             </div>
           </div>

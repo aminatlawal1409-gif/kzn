@@ -89,9 +89,9 @@ export default function Contact() {
 
             <div className="grid sm:grid-cols-2 gap-4">
               {[
-                { icon: Phone,   label: 'Phone',   value: '+27 (0) 00 000 0000',           sub: 'Mon–Fri, 05:00–22:00' },
-                { icon: Mail,    label: 'Email',   value: 'info@kzngymcenter.co.za',       sub: 'We reply within 24 hours' },
-                { icon: MapPin,  label: 'Address', value: '123 Fitness Street, Durban',    sub: 'KwaZulu-Natal, South Africa' },
+                { icon: Phone,   label: 'Phone',   value: '08165407224',                   sub: 'Mon–Fri, 05:00–22:00' },
+                { icon: Mail,    label: 'Email',   value: 'shamsudeenola6@gmail.com',      sub: 'We reply within 24 hours' },
+                { icon: MapPin,  label: 'Address', value: 'Block 2, Peace Close,',         sub: 'Lagos Island' },
                 { icon: Clock,   label: 'Hours',   value: 'Mon–Fri: 05:00–22:00',          sub: 'Sat: 06:00–20:00 | Sun: 07:00–17:00' },
               ].map(({ icon: Icon, label, value, sub }) => (
                 <div key={label} className="bg-kzn-card border border-white/[0.06] rounded-xl p-5 hover:border-kzn-red/30 transition-all duration-300 group">
