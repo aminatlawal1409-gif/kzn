@@ -1,0 +1,156 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    @apply bg-kzn-black text-white font-inter;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: rgba(255, 16, 29, 0.4);
+    color: #fff;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #111111;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #FF101D;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #D90012;
+  }
+}
+
+@layer components {
+  .section-label {
+    @apply font-montserrat text-xs font-700 tracking-[0.25em] text-kzn-red uppercase;
+  }
+
+  .section-heading {
+    @apply font-bebas text-white leading-none tracking-wide;
+  }
+
+  .btn-primary {
+    @apply bg-kzn-red hover:bg-kzn-red-dark text-white font-montserrat font-700 px-8 py-3 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-[0_0_20px_rgba(255,16,29,0.5)] focus:outline-none focus:ring-2 focus:ring-kzn-red focus:ring-offset-2 focus:ring-offset-kzn-black;
+  }
+
+  .btn-outline {
+    @apply border border-white/20 hover:border-kzn-red text-white font-montserrat font-600 px-8 py-3 rounded-full transition-all duration-300 hover:bg-kzn-red/10 focus:outline-none focus:ring-2 focus:ring-white/30;
+  }
+
+  .card-dark {
+    @apply bg-kzn-card border border-white/[0.08] rounded-2xl transition-all duration-300 hover:border-kzn-red/40 hover:shadow-[0_8px_32px_rgba(255,16,29,0.12)];
+  }
+
+  .grid-bg {
+    background-image: 
+      linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  .red-glow {
+    box-shadow: 0 0 40px rgba(255, 16, 29, 0.2), 0 0 80px rgba(255, 16, 29, 0.08);
+  }
+
+  .text-gradient-red {
+    background: linear-gradient(135deg, #FF101D 0%, #ff6b6b 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+@layer utilities {
+  .font-700 {
+    font-weight: 700;
+  }
+
+  .font-600 {
+    font-weight: 600;
+  }
+
+  .font-800 {
+    font-weight: 800;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

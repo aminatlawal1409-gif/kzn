@@ -1,0 +1,58 @@
+import type { MembershipPlan } from '../types';
+
+export const membershipPlans: MembershipPlan[] = [
+  {
+    id: 1,
+    name: 'Basic',
+    price: 'R 399',
+    period: 'per month',
+    description: 'Perfect for getting started on your fitness journey with access to all core facilities.',
+    features: [
+      'Gym floor access',
+      'Standard equipment access',
+      'Locker room & showers',
+      'Basic fitness guidance',
+      'Mobile app access',
+      'Free parking',
+    ],
+    highlighted: false,
+  },
+  {
+    id: 2,
+    name: 'Standard',
+    price: 'R 699',
+    period: 'per month',
+    description: 'Our most popular plan. Ideal for dedicated members who want full access and guided programming.',
+    features: [
+      'Full gym access — all hours',
+      'Cardio & strength equipment',
+      'Fitness assessment',
+      'Group workout sessions',
+      'Nutrition guidance',
+      'Monthly progress check-in',
+      'Guest passes (2/month)',
+      'Priority class booking',
+    ],
+    highlighted: true,
+    badge: 'Most Popular',
+  },
+  {
+    id: 3,
+    name: 'Premium',
+    price: 'R 1 199',
+    period: 'per month',
+    description: 'The ultimate KZN experience. Unlimited access, personal coaching and priority service.',
+    features: [
+      'Unlimited gym access — 24/7',
+      'Personal training sessions (4/month)',
+      'Customised fitness programme',
+      'Advanced nutrition coaching',
+      'Body composition analysis',
+      'Recovery & wellness suite',
+      'Priority booking & services',
+      'Exclusive member events',
+    ],
+    highlighted: false,
+    badge: 'Premium',
+  },
+];
