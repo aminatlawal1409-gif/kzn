@@ -1,0 +1,5 @@
+# Ensure Unix line endings for shell scripts on all platforms
+* text=auto
+
+# Mark node_modules binaries as executable
+node_modules/.bin/* eol=lf
